@@ -1,10 +1,10 @@
-const cacheName = 'wireframe-studio-18d85bd28a306c5d';
+const cacheName = 'wireframe-studio-9b322bba8ed8aca0';
 const assets = ['./index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache =>
     cache.addAll(assets.map(path => new Request(new URL(path, self.registration.scope), {cache:'reload'})))
-  ));
+  ).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
