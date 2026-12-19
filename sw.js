@@ -1,4 +1,4 @@
-const cacheName = 'wireframe-studio-66991dcdf509dc0d';
+const cacheName = 'wireframe-studio-3c84f1167f48788b';
 const assets = ['./index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
